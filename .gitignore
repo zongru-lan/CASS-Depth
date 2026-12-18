@@ -1,0 +1,17 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+
+# Local dataset archives, checkpoints, and experiment outputs
+/data/OSDaR23/train_data/
+/models/
+/experiments/
+/paper/
+/depth_vis.jpg
+*.pt
+*.pth
+*.safetensors
